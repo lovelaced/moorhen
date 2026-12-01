@@ -1,19 +1,19 @@
 {
-  "builtAt": "2026-11-30T14:13:16.618Z",
+  "builtAt": "2026-12-01T22:19:25.361Z",
   "input": "gb.osm.pbf",
   "offline": false,
-  "edges": 4709,
-  "vertices": 4923,
-  "locks": 1970,
+  "edges": 4708,
+  "vertices": 4917,
+  "locks": 1971,
   "derelictWays": 1120,
-  "lockFeatures": 1888,
+  "lockFeatures": 1889,
   "osmMoorings": 1941,
-  "osmPois": 52167,
+  "osmPois": 52192,
   "regions": 7,
   "overlayTiles": true,
   "crtFacilities": 1057,
   "crtFacilityLayers": 7,
-  "conflatedPairs": 258,
-  "notices": 359,
-  "noticesNavigationBlocking": 187
+  "conflatedPairs": 260,
+  "notices": 362,
+  "noticesNavigationBlocking": 191
 }
