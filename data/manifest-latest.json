@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T15:07:45.357Z",
+  "builtAt": "2026-12-09T17:33:00.720Z",
   "input": "gb.osm.pbf",
   "offline": false,
   "edges": 4704,
@@ -14,6 +14,6 @@
   "crtFacilities": 1057,
   "crtFacilityLayers": 7,
   "conflatedPairs": 258,
-  "notices": 353,
+  "notices": 356,
   "noticesNavigationBlocking": 190
 }
