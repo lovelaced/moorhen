@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T10:50:30.879Z",
+  "builtAt": "2026-12-28T11:55:29.712Z",
   "input": "gb.osm.pbf",
   "offline": false,
   "edges": 4719,
@@ -8,12 +8,12 @@
   "derelictWays": 1120,
   "lockFeatures": 1903,
   "osmMoorings": 1942,
-  "osmPois": 52278,
+  "osmPois": 52281,
   "regions": 7,
   "overlayTiles": true,
   "crtFacilities": 1057,
   "crtFacilityLayers": 7,
   "conflatedPairs": 258,
-  "notices": 296,
-  "noticesNavigationBlocking": 138
+  "notices": 304,
+  "noticesNavigationBlocking": 146
 }
